@@ -68,4 +68,16 @@ public class DistanceSystemTest {
 
     verify(mockUnitConverter, times(1)).metersToCentimetersCalculate(5.0);
   }
+
+  @Test
+  public void metersToCentimeters_whenCalledWithSpecificValue_returnsCorrectResult() {
+    int distanceValue = 7;
+    int degreesValue = 0;
+    UnitConverter unitConverter = new UnitConverter();
+    DistanceSystem system = new DistanceSystem(distanceValue, degreesValue, unitConverter);
+
+    double actualValue = system.metersToCentimeters(distanceValue);
+
+    assertEquals(700.0, actualValue, 0.001);
+  }
 }

@@ -82,7 +82,7 @@ public class DistanceSystemTest {
   }
 
   @Test
-  public void metersToCentimeters_whenInvalidDistance_defaultsToFive() {
+  public void metersToCentimeters_whenInvalidLowDistance_defaultsToFive() {
     int invalidDistanceValue = -3;
     int degreesValue = 0;
     UnitConverter unitConverter = new UnitConverter();
@@ -103,5 +103,16 @@ public class DistanceSystemTest {
     double actualValue = system.metersToCentimeters(system.getDistance());
 
     assertEquals(500, actualValue, 0.001);
+  }
+
+  @Test
+  public void getDegrees_whenNotZero_returnsSetValue() {
+    int distanceValue = 5;
+    int degreesValue = 45;
+    DistanceSystem system = new DistanceSystem(distanceValue, degreesValue);
+
+    int actualDegrees = system.getDegrees();
+
+    assertEquals(degreesValue, actualDegrees);
   }
 }

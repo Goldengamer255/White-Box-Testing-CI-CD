@@ -92,4 +92,16 @@ public class DistanceSystemTest {
 
     assertEquals(500.0, actualValue, 0.001);
   }
+
+  @Test
+  public void metersToCentimeters_whenInvalidHighDistance_returnsFive() {
+    int distanceValue = 15;
+    int degreesValue = 0;
+    UnitConverter unitConverter = new UnitConverter();
+    DistanceSystem system = new DistanceSystem(distanceValue, degreesValue, unitConverter);
+
+    double actualValue = system.metersToCentimeters(system.getDistance());
+
+    assertEquals(500, actualValue, 0.001);
+  }
 }

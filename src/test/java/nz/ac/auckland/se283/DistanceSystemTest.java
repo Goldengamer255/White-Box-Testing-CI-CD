@@ -80,4 +80,16 @@ public class DistanceSystemTest {
 
     assertEquals(700.0, actualValue, 0.001);
   }
+
+  @Test
+  public void metersToCentimeters_whenInvalidDistance_defaultsToFive() {
+    int invalidDistanceValue = -3;
+    int degreesValue = 0;
+    UnitConverter unitConverter = new UnitConverter();
+    DistanceSystem system = new DistanceSystem(invalidDistanceValue, degreesValue, unitConverter);
+
+    double actualValue = system.metersToCentimeters(system.getDistance());
+
+    assertEquals(500.0, actualValue, 0.001);
+  }
 }

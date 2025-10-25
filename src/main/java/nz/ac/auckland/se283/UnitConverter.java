@@ -5,7 +5,7 @@ public class UnitConverter {
   public static final int CONVERSION_CENTIMETERS = 100;
 
   // converts meters to centimeters
-  public double metersToCentimeters(double meters) {
+  public double metersToCentimetersCalculate(double meters) {
     return meters * CONVERSION_CENTIMETERS;
   }
 }

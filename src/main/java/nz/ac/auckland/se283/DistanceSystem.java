@@ -47,7 +47,7 @@ public class DistanceSystem {
   }
 
   public double metersToCentimeters(double meters) {
-    return unitConverter.metersToCentimeters(
+    return unitConverter.metersToCentimetersCalculate(
         meters); // Delegates the conversion to the injected UnitConverter
   }
 }

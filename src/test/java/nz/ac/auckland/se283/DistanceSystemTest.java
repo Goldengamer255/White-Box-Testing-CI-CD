@@ -59,13 +59,13 @@ public class DistanceSystemTest {
   @Test
   public void metersToCentimeters_whenCalled_callsConverter() {
 
-    Mockito.when(mockUnitConverter.metersToCentimeters(5.0))
+    Mockito.when(mockUnitConverter.metersToCentimetersCalculate(5.0))
         .thenReturn(500.0); // Mocking behavior this is the test for mock
 
     DistanceSystem system = new DistanceSystem(mockUnitConverter);
 
     system.metersToCentimeters(5.0);
 
-    verify(mockUnitConverter, times(1)).metersToCentimeters(5.0);
+    verify(mockUnitConverter, times(1)).metersToCentimetersCalculate(5.0);
   }
 }

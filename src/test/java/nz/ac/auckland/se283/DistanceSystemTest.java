@@ -81,24 +81,12 @@ public class DistanceSystemTest {
     assertEquals(700.0, actualValue, 0.001);
   }
 
-  @Test
-  public void metersToCentimeters_whenInvalidLowDistance_defaultsToFive() {
-    int invalidDistanceValue = -3;
+  @ParameterizedTest(name = "metersToCentimeters_whenDistance{0}_thenDefaultsToFive")
+  @ValueSource(ints = {-3, 15})
+  public void metersToCentimeters_whenInvalidDistance_thenDefaultsToFive(int invalidDistance) {
     int degreesValue = 0;
     UnitConverter unitConverter = new UnitConverter();
-    DistanceSystem system = new DistanceSystem(invalidDistanceValue, degreesValue, unitConverter);
-
-    double actualValue = system.metersToCentimeters(system.getDistance());
-
-    assertEquals(500.0, actualValue, 0.001);
-  }
-
-  @Test
-  public void metersToCentimeters_whenInvalidHighDistance_returnsFive() {
-    int distanceValue = 15;
-    int degreesValue = 0;
-    UnitConverter unitConverter = new UnitConverter();
-    DistanceSystem system = new DistanceSystem(distanceValue, degreesValue, unitConverter);
+    DistanceSystem system = new DistanceSystem(invalidDistance, degreesValue, unitConverter);
 
     double actualValue = system.metersToCentimeters(system.getDistance());
 

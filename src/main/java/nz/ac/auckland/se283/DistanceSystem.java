@@ -17,8 +17,6 @@ public class DistanceSystem {
       this.distance = distance;
     }
     this.degrees = degrees;
-    // Removed: this.unitConverter = new UnitConverter();
-
   }
 
   // Constructor for dependency injection (used in tests)

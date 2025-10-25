@@ -1,8 +1,5 @@
 package nz.ac.auckland.se283;
 
-import java.util.HashSet;
-import java.util.Set;
-
 public class LevelSystem {
 
   private static final String level1_concept =
@@ -12,8 +9,6 @@ public class LevelSystem {
   private static final String level4_concept = "Loops";
   private static final String level5_concept = "Methods";
   private static final String level6_concept = "Arrays_and_ArrayLists";
-
-  Set<String> concepts = new HashSet<>();
 
   public String getConceptForLevel(int level) {
     if (level < 1 || level > 6) {

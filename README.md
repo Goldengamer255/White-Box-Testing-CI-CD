@@ -1,4 +1,4 @@
-# Distance & Level System — Java Unit Testing Project 🧪
+# Distance & Level System — Java Unit WhiteBox/Blackbox Testing Project 🧪
 
 A Java project demonstrating software testing principles through Black-Box and White-Box testing of a Distance System, Level System, and Unit Converter. Built to validate boundary conditions, exception handling, dependency injection, and equivalence partitioning.
 
